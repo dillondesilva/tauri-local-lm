@@ -1,0 +1,643 @@
+{
+  "components": [
+    {
+      "name": "button",
+      "description": "Use the button component to help users carry out an action like starting an application or saving their information.",
+      "keywords": ["button", "submit", "continue", "start", "action", "cta", "click"],
+      "cssClasses": [
+        "govuk-button",
+        "govuk-button--secondary",
+        "govuk-button--warning",
+        "govuk-button--start",
+        "govuk-button--disabled"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<button type=\"submit\" class=\"govuk-button\" data-module=\"govuk-button\">Save and continue</button>"
+        },
+        {
+          "name": "secondary",
+          "html": "<button type=\"button\" class=\"govuk-button govuk-button--secondary\" data-module=\"govuk-button\">Find address</button>"
+        },
+        {
+          "name": "warning",
+          "html": "<button type=\"button\" class=\"govuk-button govuk-button--warning\" data-module=\"govuk-button\">Delete account</button>"
+        },
+        {
+          "name": "start",
+          "html": "<a href=\"#\" role=\"button\" draggable=\"false\" class=\"govuk-button govuk-button--start\" data-module=\"govuk-button\">Start now<svg class=\"govuk-button__start-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"17.5\" height=\"19\" viewBox=\"0 0 33 40\" aria-hidden=\"true\" focusable=\"false\"><path fill=\"currentColor\" d=\"M0 0h13l20 20-20 20H0l20-20z\"/></svg></a>"
+        }
+      ],
+      "accessibility": "Buttons must have a visible focus state, use the correct element (button for actions, link for navigation), and have descriptive text."
+    },
+    {
+      "name": "text-input",
+      "description": "Use the text input component when you need to let users enter text that's no longer than a single line.",
+      "keywords": ["input", "text", "field", "textbox", "form", "enter", "type", "name", "email"],
+      "cssClasses": [
+        "govuk-input",
+        "govuk-input--width-2",
+        "govuk-input--width-3",
+        "govuk-input--width-4",
+        "govuk-input--width-5",
+        "govuk-input--width-10",
+        "govuk-input--width-20",
+        "govuk-input--error",
+        "govuk-input--extra-letter-spacing"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-form-group\">\n  <label class=\"govuk-label\" for=\"full-name\">Full name</label>\n  <input class=\"govuk-input\" id=\"full-name\" name=\"fullName\" type=\"text\">\n</div>"
+        },
+        {
+          "name": "with-hint",
+          "html": "<div class=\"govuk-form-group\">\n  <label class=\"govuk-label\" for=\"ni-number\">National Insurance number</label>\n  <div class=\"govuk-hint\" id=\"ni-number-hint\">It's on your National Insurance card, benefit letter, payslip or P60. For example, 'QQ 12 34 56 C'.</div>\n  <input class=\"govuk-input govuk-input--width-10\" id=\"ni-number\" name=\"niNumber\" type=\"text\" aria-describedby=\"ni-number-hint\">\n</div>"
+        },
+        {
+          "name": "with-error",
+          "html": "<div class=\"govuk-form-group govuk-form-group--error\">\n  <label class=\"govuk-label\" for=\"email\">Email address</label>\n  <p class=\"govuk-error-message\" id=\"email-error\"><span class=\"govuk-visually-hidden\">Error:</span> Enter an email address</p>\n  <input class=\"govuk-input govuk-input--error\" id=\"email\" name=\"email\" type=\"email\" aria-describedby=\"email-error\">\n</div>"
+        }
+      ],
+      "accessibility": "Always use a label element with the input. Use aria-describedby to link hints and error messages."
+    },
+    {
+      "name": "textarea",
+      "description": "Use the textarea component when you need to let users enter an amount of text that's longer than a single line.",
+      "keywords": ["textarea", "multiline", "text", "long", "description", "comments", "message", "feedback"],
+      "cssClasses": [
+        "govuk-textarea",
+        "govuk-textarea--error"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-form-group\">\n  <label class=\"govuk-label\" for=\"more-detail\">Can you provide more detail?</label>\n  <div class=\"govuk-hint\" id=\"more-detail-hint\">Do not include personal or financial information.</div>\n  <textarea class=\"govuk-textarea\" id=\"more-detail\" name=\"moreDetail\" rows=\"5\" aria-describedby=\"more-detail-hint\"></textarea>\n</div>"
+        }
+      ],
+      "accessibility": "Always use a label element. Set an appropriate rows attribute for the expected content length."
+    },
+    {
+      "name": "radios",
+      "description": "Use the radios component when users can only select one option from a list.",
+      "keywords": ["radio", "radios", "choice", "select", "option", "single", "yes", "no"],
+      "cssClasses": [
+        "govuk-radios",
+        "govuk-radios--inline",
+        "govuk-radios--small",
+        "govuk-radios__item",
+        "govuk-radios__input",
+        "govuk-radios__label",
+        "govuk-radios__hint",
+        "govuk-radios__divider",
+        "govuk-radios__conditional"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-form-group\">\n  <fieldset class=\"govuk-fieldset\">\n    <legend class=\"govuk-fieldset__legend govuk-fieldset__legend--l\">\n      <h1 class=\"govuk-fieldset__heading\">Where do you live?</h1>\n    </legend>\n    <div class=\"govuk-radios\" data-module=\"govuk-radios\">\n      <div class=\"govuk-radios__item\">\n        <input class=\"govuk-radios__input\" id=\"where-do-you-live\" name=\"whereDoYouLive\" type=\"radio\" value=\"england\">\n        <label class=\"govuk-radios__label\" for=\"where-do-you-live\">England</label>\n      </div>\n      <div class=\"govuk-radios__item\">\n        <input class=\"govuk-radios__input\" id=\"where-do-you-live-2\" name=\"whereDoYouLive\" type=\"radio\" value=\"scotland\">\n        <label class=\"govuk-radios__label\" for=\"where-do-you-live-2\">Scotland</label>\n      </div>\n      <div class=\"govuk-radios__item\">\n        <input class=\"govuk-radios__input\" id=\"where-do-you-live-3\" name=\"whereDoYouLive\" type=\"radio\" value=\"wales\">\n        <label class=\"govuk-radios__label\" for=\"where-do-you-live-3\">Wales</label>\n      </div>\n    </div>\n  </fieldset>\n</div>"
+        },
+        {
+          "name": "inline",
+          "html": "<div class=\"govuk-form-group\">\n  <fieldset class=\"govuk-fieldset\">\n    <legend class=\"govuk-fieldset__legend\">Have you changed your name?</legend>\n    <div class=\"govuk-radios govuk-radios--inline\" data-module=\"govuk-radios\">\n      <div class=\"govuk-radios__item\">\n        <input class=\"govuk-radios__input\" id=\"changed-name\" name=\"changedName\" type=\"radio\" value=\"yes\">\n        <label class=\"govuk-radios__label\" for=\"changed-name\">Yes</label>\n      </div>\n      <div class=\"govuk-radios__item\">\n        <input class=\"govuk-radios__input\" id=\"changed-name-2\" name=\"changedName\" type=\"radio\" value=\"no\">\n        <label class=\"govuk-radios__label\" for=\"changed-name-2\">No</label>\n      </div>\n    </div>\n  </fieldset>\n</div>"
+        }
+      ],
+      "accessibility": "Always use a fieldset and legend to group radios. Each radio must have a label."
+    },
+    {
+      "name": "checkboxes",
+      "description": "Use the checkboxes component when you need to let users select one or more options from a list.",
+      "keywords": ["checkbox", "checkboxes", "multiple", "select", "options", "tick", "check"],
+      "cssClasses": [
+        "govuk-checkboxes",
+        "govuk-checkboxes--small",
+        "govuk-checkboxes__item",
+        "govuk-checkboxes__input",
+        "govuk-checkboxes__label",
+        "govuk-checkboxes__hint",
+        "govuk-checkboxes__divider",
+        "govuk-checkboxes__conditional"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-form-group\">\n  <fieldset class=\"govuk-fieldset\">\n    <legend class=\"govuk-fieldset__legend govuk-fieldset__legend--l\">\n      <h1 class=\"govuk-fieldset__heading\">Which types of waste do you transport?</h1>\n    </legend>\n    <div class=\"govuk-checkboxes\" data-module=\"govuk-checkboxes\">\n      <div class=\"govuk-checkboxes__item\">\n        <input class=\"govuk-checkboxes__input\" id=\"waste\" name=\"waste\" type=\"checkbox\" value=\"animal\">\n        <label class=\"govuk-checkboxes__label\" for=\"waste\">Waste from animal carcasses</label>\n      </div>\n      <div class=\"govuk-checkboxes__item\">\n        <input class=\"govuk-checkboxes__input\" id=\"waste-2\" name=\"waste\" type=\"checkbox\" value=\"mines\">\n        <label class=\"govuk-checkboxes__label\" for=\"waste-2\">Waste from mines or quarries</label>\n      </div>\n      <div class=\"govuk-checkboxes__item\">\n        <input class=\"govuk-checkboxes__input\" id=\"waste-3\" name=\"waste\" type=\"checkbox\" value=\"farm\">\n        <label class=\"govuk-checkboxes__label\" for=\"waste-3\">Farm or agricultural waste</label>\n      </div>\n    </div>\n  </fieldset>\n</div>"
+        }
+      ],
+      "accessibility": "Always use a fieldset and legend to group checkboxes. Each checkbox must have a label."
+    },
+    {
+      "name": "select",
+      "description": "Use the select component when you need to let users choose from a list of options. Only use the select component as a last resort.",
+      "keywords": ["select", "dropdown", "menu", "list", "choose", "pick"],
+      "cssClasses": [
+        "govuk-select",
+        "govuk-select--error"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-form-group\">\n  <label class=\"govuk-label\" for=\"sort\">Sort by</label>\n  <select class=\"govuk-select\" id=\"sort\" name=\"sort\">\n    <option value=\"published\">Recently published</option>\n    <option value=\"updated\" selected>Recently updated</option>\n    <option value=\"views\">Most views</option>\n    <option value=\"comments\">Most comments</option>\n  </select>\n</div>"
+        }
+      ],
+      "accessibility": "Avoid using select for navigation. Prefer radios for fewer than 7 options."
+    },
+    {
+      "name": "date-input",
+      "description": "Use the date input component when you need to let users enter a date.",
+      "keywords": ["date", "day", "month", "year", "dob", "birth", "calendar"],
+      "cssClasses": [
+        "govuk-date-input",
+        "govuk-date-input__item",
+        "govuk-date-input__label",
+        "govuk-date-input__input"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-form-group\">\n  <fieldset class=\"govuk-fieldset\" role=\"group\" aria-describedby=\"passport-issued-hint\">\n    <legend class=\"govuk-fieldset__legend govuk-fieldset__legend--l\">\n      <h1 class=\"govuk-fieldset__heading\">When was your passport issued?</h1>\n    </legend>\n    <div class=\"govuk-hint\" id=\"passport-issued-hint\">For example, 27 3 2007</div>\n    <div class=\"govuk-date-input\" id=\"passport-issued\">\n      <div class=\"govuk-date-input__item\">\n        <div class=\"govuk-form-group\">\n          <label class=\"govuk-label govuk-date-input__label\" for=\"passport-issued-day\">Day</label>\n          <input class=\"govuk-input govuk-date-input__input govuk-input--width-2\" id=\"passport-issued-day\" name=\"passport-issued-day\" type=\"text\" inputmode=\"numeric\">\n        </div>\n      </div>\n      <div class=\"govuk-date-input__item\">\n        <div class=\"govuk-form-group\">\n          <label class=\"govuk-label govuk-date-input__label\" for=\"passport-issued-month\">Month</label>\n          <input class=\"govuk-input govuk-date-input__input govuk-input--width-2\" id=\"passport-issued-month\" name=\"passport-issued-month\" type=\"text\" inputmode=\"numeric\">\n        </div>\n      </div>\n      <div class=\"govuk-date-input__item\">\n        <div class=\"govuk-form-group\">\n          <label class=\"govuk-label govuk-date-input__label\" for=\"passport-issued-year\">Year</label>\n          <input class=\"govuk-input govuk-date-input__input govuk-input--width-4\" id=\"passport-issued-year\" name=\"passport-issued-year\" type=\"text\" inputmode=\"numeric\">\n        </div>\n      </div>\n    </div>\n  </fieldset>\n</div>"
+        }
+      ],
+      "accessibility": "Use fieldset and legend. Use inputmode=\"numeric\" for mobile keyboards. Include hint with date format."
+    },
+    {
+      "name": "error-summary",
+      "description": "Use the error summary component at the top of a page to summarise any errors a user has made.",
+      "keywords": ["error", "summary", "validation", "mistakes", "problems"],
+      "cssClasses": [
+        "govuk-error-summary",
+        "govuk-error-summary__title",
+        "govuk-error-summary__body",
+        "govuk-error-summary__list"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-error-summary\" data-module=\"govuk-error-summary\">\n  <div role=\"alert\">\n    <h2 class=\"govuk-error-summary__title\">There is a problem</h2>\n    <div class=\"govuk-error-summary__body\">\n      <ul class=\"govuk-list govuk-error-summary__list\">\n        <li>\n          <a href=\"#full-name\">Enter your full name</a>\n        </li>\n        <li>\n          <a href=\"#email\">Enter an email address in the correct format, like name@example.com</a>\n        </li>\n      </ul>\n    </div>\n  </div>\n</div>"
+        }
+      ],
+      "accessibility": "Place at top of main content. Use role=\"alert\". Link each error to its field."
+    },
+    {
+      "name": "error-message",
+      "description": "Use the error message component to tell users about errors in form fields.",
+      "keywords": ["error", "message", "validation", "field", "inline"],
+      "cssClasses": [
+        "govuk-error-message"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<p class=\"govuk-error-message\" id=\"full-name-error\">\n  <span class=\"govuk-visually-hidden\">Error:</span> Enter your full name\n</p>"
+        }
+      ],
+      "accessibility": "Include visually hidden 'Error:' prefix for screen readers. Link to field with aria-describedby."
+    },
+    {
+      "name": "panel",
+      "description": "Use the panel component to display important information when a transaction has been completed.",
+      "keywords": ["panel", "confirmation", "success", "complete", "done", "reference"],
+      "cssClasses": [
+        "govuk-panel",
+        "govuk-panel--confirmation",
+        "govuk-panel__title",
+        "govuk-panel__body"
+      ],
+      "examples": [
+        {
+          "name": "confirmation",
+          "html": "<div class=\"govuk-panel govuk-panel--confirmation\">\n  <h1 class=\"govuk-panel__title\">Application complete</h1>\n  <div class=\"govuk-panel__body\">Your reference number<br><strong>HDJ2123F</strong></div>\n</div>"
+        }
+      ],
+      "accessibility": "Use after a successful form submission. Include reference numbers in the panel body."
+    },
+    {
+      "name": "inset-text",
+      "description": "Use the inset text component to differentiate a block of text from the content that surrounds it.",
+      "keywords": ["inset", "highlight", "aside", "note", "important"],
+      "cssClasses": [
+        "govuk-inset-text"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-inset-text\">\n  It can take up to 8 weeks to register a lasting power of attorney if there are no mistakes in the application.\n</div>"
+        }
+      ],
+      "accessibility": "Don't overuse inset text. It's for differentiating content, not for emphasis."
+    },
+    {
+      "name": "warning-text",
+      "description": "Use the warning text component to warn users about something important.",
+      "keywords": ["warning", "alert", "caution", "important", "notice"],
+      "cssClasses": [
+        "govuk-warning-text",
+        "govuk-warning-text__icon",
+        "govuk-warning-text__text",
+        "govuk-warning-text__assistive"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-warning-text\">\n  <span class=\"govuk-warning-text__icon\" aria-hidden=\"true\">!</span>\n  <strong class=\"govuk-warning-text__text\">\n    <span class=\"govuk-warning-text__assistive\">Warning</span>\n    You can be fined up to £5,000 if you do not register.\n  </strong>\n</div>"
+        }
+      ],
+      "accessibility": "Include visually hidden 'Warning' text for screen readers."
+    },
+    {
+      "name": "details",
+      "description": "Use the details component to make a page easier to scan by letting users reveal more detailed information only if they need it.",
+      "keywords": ["details", "expand", "collapse", "accordion", "show", "hide", "more"],
+      "cssClasses": [
+        "govuk-details",
+        "govuk-details__summary",
+        "govuk-details__summary-text",
+        "govuk-details__text"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<details class=\"govuk-details\">\n  <summary class=\"govuk-details__summary\">\n    <span class=\"govuk-details__summary-text\">Help with nationality</span>\n  </summary>\n  <div class=\"govuk-details__text\">\n    We need to know your nationality so we can work out which elections you're entitled to vote in. If you cannot provide your nationality, you'll have to send copies of identity documents through the post.\n  </div>\n</details>"
+        }
+      ],
+      "accessibility": "Details is natively accessible. Don't use for critical information."
+    },
+    {
+      "name": "summary-list",
+      "description": "Use the summary list component to summarise information, for example, a user's responses at the end of a form.",
+      "keywords": ["summary", "list", "review", "check", "answers", "responses"],
+      "cssClasses": [
+        "govuk-summary-list",
+        "govuk-summary-list--no-border",
+        "govuk-summary-list__row",
+        "govuk-summary-list__key",
+        "govuk-summary-list__value",
+        "govuk-summary-list__actions"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<dl class=\"govuk-summary-list\">\n  <div class=\"govuk-summary-list__row\">\n    <dt class=\"govuk-summary-list__key\">Name</dt>\n    <dd class=\"govuk-summary-list__value\">Sarah Philips</dd>\n    <dd class=\"govuk-summary-list__actions\">\n      <a class=\"govuk-link\" href=\"#\">Change<span class=\"govuk-visually-hidden\"> name</span></a>\n    </dd>\n  </div>\n  <div class=\"govuk-summary-list__row\">\n    <dt class=\"govuk-summary-list__key\">Date of birth</dt>\n    <dd class=\"govuk-summary-list__value\">5 January 1978</dd>\n    <dd class=\"govuk-summary-list__actions\">\n      <a class=\"govuk-link\" href=\"#\">Change<span class=\"govuk-visually-hidden\"> date of birth</span></a>\n    </dd>\n  </div>\n</dl>"
+        }
+      ],
+      "accessibility": "Use description list markup (dl, dt, dd). Include visually hidden text in Change links."
+    },
+    {
+      "name": "table",
+      "description": "Use the table component to make information easier to compare and scan for users.",
+      "keywords": ["table", "data", "rows", "columns", "grid", "tabular"],
+      "cssClasses": [
+        "govuk-table",
+        "govuk-table__caption",
+        "govuk-table__head",
+        "govuk-table__body",
+        "govuk-table__row",
+        "govuk-table__header",
+        "govuk-table__cell",
+        "govuk-table__cell--numeric"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<table class=\"govuk-table\">\n  <caption class=\"govuk-table__caption govuk-table__caption--m\">Dates and amounts</caption>\n  <thead class=\"govuk-table__head\">\n    <tr class=\"govuk-table__row\">\n      <th scope=\"col\" class=\"govuk-table__header\">Date</th>\n      <th scope=\"col\" class=\"govuk-table__header\">Amount</th>\n    </tr>\n  </thead>\n  <tbody class=\"govuk-table__body\">\n    <tr class=\"govuk-table__row\">\n      <th scope=\"row\" class=\"govuk-table__header\">First 6 weeks</th>\n      <td class=\"govuk-table__cell\">£109.80 per week</td>\n    </tr>\n    <tr class=\"govuk-table__row\">\n      <th scope=\"row\" class=\"govuk-table__header\">Next 33 weeks</th>\n      <td class=\"govuk-table__cell\">£109.80 per week</td>\n    </tr>\n  </tbody>\n</table>"
+        }
+      ],
+      "accessibility": "Use th with scope attribute. Include a caption. Use numeric alignment for numbers."
+    },
+    {
+      "name": "notification-banner",
+      "description": "Use a notification banner to tell users about something they need to know.",
+      "keywords": ["notification", "banner", "alert", "message", "info", "success"],
+      "cssClasses": [
+        "govuk-notification-banner",
+        "govuk-notification-banner--success",
+        "govuk-notification-banner__header",
+        "govuk-notification-banner__title",
+        "govuk-notification-banner__content",
+        "govuk-notification-banner__heading",
+        "govuk-notification-banner__link"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-notification-banner\" role=\"region\" aria-labelledby=\"govuk-notification-banner-title\" data-module=\"govuk-notification-banner\">\n  <div class=\"govuk-notification-banner__header\">\n    <h2 class=\"govuk-notification-banner__title\" id=\"govuk-notification-banner-title\">Important</h2>\n  </div>\n  <div class=\"govuk-notification-banner__content\">\n    <p class=\"govuk-notification-banner__heading\">You have 7 days left to send your application. <a class=\"govuk-notification-banner__link\" href=\"#\">View application</a>.</p>\n  </div>\n</div>"
+        },
+        {
+          "name": "success",
+          "html": "<div class=\"govuk-notification-banner govuk-notification-banner--success\" role=\"alert\" aria-labelledby=\"govuk-notification-banner-title\" data-module=\"govuk-notification-banner\">\n  <div class=\"govuk-notification-banner__header\">\n    <h2 class=\"govuk-notification-banner__title\" id=\"govuk-notification-banner-title\">Success</h2>\n  </div>\n  <div class=\"govuk-notification-banner__content\">\n    <h3 class=\"govuk-notification-banner__heading\">Training outcome recorded and trainee withdrawn</h3>\n    <p class=\"govuk-body\">Contact <a class=\"govuk-notification-banner__link\" href=\"#\">example@email.com</a> if you think there's a problem.</p>\n  </div>\n</div>"
+        }
+      ],
+      "accessibility": "Use role=\"region\" for important info, role=\"alert\" for success. Include aria-labelledby."
+    },
+    {
+      "name": "back-link",
+      "description": "Use the back link component to help users go back to the previous page in a multi-page transaction.",
+      "keywords": ["back", "link", "previous", "return", "navigation"],
+      "cssClasses": [
+        "govuk-back-link"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<a href=\"#\" class=\"govuk-back-link\">Back</a>"
+        }
+      ],
+      "accessibility": "Place at the top of a page, before the main heading. Use browser history or explicit URL."
+    },
+    {
+      "name": "breadcrumbs",
+      "description": "Use the breadcrumbs component to help users understand where they are in the website's structure and move between levels.",
+      "keywords": ["breadcrumbs", "navigation", "hierarchy", "trail", "path"],
+      "cssClasses": [
+        "govuk-breadcrumbs",
+        "govuk-breadcrumbs--collapse-on-mobile",
+        "govuk-breadcrumbs__list",
+        "govuk-breadcrumbs__list-item",
+        "govuk-breadcrumbs__link"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-breadcrumbs\">\n  <ol class=\"govuk-breadcrumbs__list\">\n    <li class=\"govuk-breadcrumbs__list-item\">\n      <a class=\"govuk-breadcrumbs__link\" href=\"#\">Home</a>\n    </li>\n    <li class=\"govuk-breadcrumbs__list-item\">\n      <a class=\"govuk-breadcrumbs__link\" href=\"#\">Passports, travel and living abroad</a>\n    </li>\n    <li class=\"govuk-breadcrumbs__list-item\">\n      <a class=\"govuk-breadcrumbs__link\" href=\"#\">Travel abroad</a>\n    </li>\n  </ol>\n</div>"
+        }
+      ],
+      "accessibility": "Use ordered list. Don't include the current page as a link."
+    },
+    {
+      "name": "pagination",
+      "description": "Use the pagination component to help users navigate through a set of pages or items.",
+      "keywords": ["pagination", "pages", "next", "previous", "navigate"],
+      "cssClasses": [
+        "govuk-pagination",
+        "govuk-pagination__list",
+        "govuk-pagination__item",
+        "govuk-pagination__link",
+        "govuk-pagination__prev",
+        "govuk-pagination__next",
+        "govuk-pagination__icon"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<nav class=\"govuk-pagination\" role=\"navigation\" aria-label=\"results\">\n  <div class=\"govuk-pagination__prev\">\n    <a class=\"govuk-link govuk-pagination__link\" href=\"#\" rel=\"prev\">\n      <svg class=\"govuk-pagination__icon govuk-pagination__icon--prev\" xmlns=\"http://www.w3.org/2000/svg\" height=\"13\" width=\"15\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 15 13\">\n        <path d=\"m6.5938-0.0078125-6.7266 6.7266 6.7441 6.4062 1.377-1.449-4.1856-3.9768h12.896v-2h-12.984l4.2931-4.293-1.414-1.414z\"></path>\n      </svg>\n      <span class=\"govuk-pagination__link-title\">Previous</span>\n    </a>\n  </div>\n  <ul class=\"govuk-pagination__list\">\n    <li class=\"govuk-pagination__item\">\n      <a class=\"govuk-link govuk-pagination__link\" href=\"#\" aria-label=\"Page 1\">1</a>\n    </li>\n    <li class=\"govuk-pagination__item govuk-pagination__item--current\">\n      <a class=\"govuk-link govuk-pagination__link\" href=\"#\" aria-label=\"Page 2\" aria-current=\"page\">2</a>\n    </li>\n    <li class=\"govuk-pagination__item\">\n      <a class=\"govuk-link govuk-pagination__link\" href=\"#\" aria-label=\"Page 3\">3</a>\n    </li>\n  </ul>\n  <div class=\"govuk-pagination__next\">\n    <a class=\"govuk-link govuk-pagination__link\" href=\"#\" rel=\"next\">\n      <span class=\"govuk-pagination__link-title\">Next</span>\n      <svg class=\"govuk-pagination__icon govuk-pagination__icon--next\" xmlns=\"http://www.w3.org/2000/svg\" height=\"13\" width=\"15\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 15 13\">\n        <path d=\"m8.107-0.0078125-1.4136 1.414 4.2926 4.293h-12.986v2h12.896l-4.1855 3.9766 1.377 1.4492 6.7441-6.4062-6.7246-6.7266z\"></path>\n      </svg>\n    </a>\n  </div>\n</nav>"
+        }
+      ],
+      "accessibility": "Use nav element with role=\"navigation\". Include aria-label. Use rel=\"prev\" and rel=\"next\"."
+    },
+    {
+      "name": "fieldset",
+      "description": "Use the fieldset component to group related form inputs.",
+      "keywords": ["fieldset", "legend", "group", "form", "section"],
+      "cssClasses": [
+        "govuk-fieldset",
+        "govuk-fieldset__legend",
+        "govuk-fieldset__legend--l",
+        "govuk-fieldset__legend--m",
+        "govuk-fieldset__legend--s",
+        "govuk-fieldset__legend--xl",
+        "govuk-fieldset__heading"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<fieldset class=\"govuk-fieldset\">\n  <legend class=\"govuk-fieldset__legend govuk-fieldset__legend--l\">\n    <h1 class=\"govuk-fieldset__heading\">What is your address?</h1>\n  </legend>\n  <!-- form inputs here -->\n</fieldset>"
+        }
+      ],
+      "accessibility": "Use fieldset to group related inputs like radios, checkboxes, or address fields."
+    },
+    {
+      "name": "file-upload",
+      "description": "Use the file upload component to let users select and upload a file.",
+      "keywords": ["file", "upload", "attach", "document", "image"],
+      "cssClasses": [
+        "govuk-file-upload"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<div class=\"govuk-form-group\">\n  <label class=\"govuk-label\" for=\"file-upload-1\">Upload a file</label>\n  <input class=\"govuk-file-upload\" id=\"file-upload-1\" name=\"fileUpload1\" type=\"file\">\n</div>"
+        }
+      ],
+      "accessibility": "Use a label element. Consider adding hint text about file types and size limits."
+    },
+    {
+      "name": "tag",
+      "description": "Use the tag component to show users the status of something.",
+      "keywords": ["tag", "status", "badge", "label", "state"],
+      "cssClasses": [
+        "govuk-tag",
+        "govuk-tag--grey",
+        "govuk-tag--green",
+        "govuk-tag--turquoise",
+        "govuk-tag--blue",
+        "govuk-tag--purple",
+        "govuk-tag--pink",
+        "govuk-tag--red",
+        "govuk-tag--orange",
+        "govuk-tag--yellow"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<strong class=\"govuk-tag\">Completed</strong>"
+        },
+        {
+          "name": "grey",
+          "html": "<strong class=\"govuk-tag govuk-tag--grey\">Inactive</strong>"
+        },
+        {
+          "name": "green",
+          "html": "<strong class=\"govuk-tag govuk-tag--green\">New</strong>"
+        },
+        {
+          "name": "blue",
+          "html": "<strong class=\"govuk-tag govuk-tag--blue\">Pending</strong>"
+        }
+      ],
+      "accessibility": "Don't rely on colour alone to convey meaning. The text should describe the status."
+    },
+    {
+      "name": "task-list",
+      "description": "Use the task list component to help users understand what tasks they need to complete and their status.",
+      "keywords": ["task", "list", "todo", "progress", "steps", "checklist"],
+      "cssClasses": [
+        "govuk-task-list",
+        "govuk-task-list__item",
+        "govuk-task-list__link",
+        "govuk-task-list__status"
+      ],
+      "examples": [
+        {
+          "name": "default",
+          "html": "<ul class=\"govuk-task-list\">\n  <li class=\"govuk-task-list__item govuk-task-list__item--with-link\">\n    <div class=\"govuk-task-list__name-and-hint\">\n      <a class=\"govuk-link govuk-task-list__link\" href=\"#\" aria-describedby=\"company-details-1-status\">Company details</a>\n    </div>\n    <div class=\"govuk-task-list__status\" id=\"company-details-1-status\">\n      <strong class=\"govuk-tag govuk-tag--blue\">In progress</strong>\n    </div>\n  </li>\n  <li class=\"govuk-task-list__item govuk-task-list__item--with-link\">\n    <div class=\"govuk-task-list__name-and-hint\">\n      <a class=\"govuk-link govuk-task-list__link\" href=\"#\" aria-describedby=\"contact-details-1-status\">Contact details</a>\n    </div>\n    <div class=\"govuk-task-list__status\" id=\"contact-details-1-status\">Completed</div>\n  </li>\n</ul>"
+        }
+      ],
+      "accessibility": "Link task names to their pages. Use aria-describedby to associate status with task."
+    }
+  ],
+  "typography": {
+    "headings": [
+      "govuk-heading-xl",
+      "govuk-heading-l",
+      "govuk-heading-m",
+      "govuk-heading-s"
+    ],
+    "body": [
+      "govuk-body",
+      "govuk-body-l",
+      "govuk-body-s",
+      "govuk-body-xs"
+    ],
+    "lists": [
+      "govuk-list",
+      "govuk-list--bullet",
+      "govuk-list--number",
+      "govuk-list--spaced"
+    ],
+    "links": [
+      "govuk-link",
+      "govuk-link--no-underline",
+      "govuk-link--no-visited-state",
+      "govuk-link--inverse"
+    ],
+    "sections": [
+      "govuk-section-break",
+      "govuk-section-break--visible",
+      "govuk-section-break--xl",
+      "govuk-section-break--l",
+      "govuk-section-break--m"
+    ]
+  },
+  "layout": {
+    "width": [
+      "govuk-!-width-one-half",
+      "govuk-!-width-one-third",
+      "govuk-!-width-two-thirds",
+      "govuk-!-width-one-quarter",
+      "govuk-!-width-three-quarters",
+      "govuk-!-width-full"
+    ],
+    "grid": [
+      "govuk-grid-row",
+      "govuk-grid-column-one-quarter",
+      "govuk-grid-column-one-third",
+      "govuk-grid-column-one-half",
+      "govuk-grid-column-two-thirds",
+      "govuk-grid-column-three-quarters",
+      "govuk-grid-column-full"
+    ],
+    "main": [
+      "govuk-main-wrapper",
+      "govuk-main-wrapper--auto-spacing",
+      "govuk-main-wrapper--l"
+    ]
+  },
+  "spacing": {
+    "margin": [
+      "govuk-!-margin-0",
+      "govuk-!-margin-1",
+      "govuk-!-margin-2",
+      "govuk-!-margin-3",
+      "govuk-!-margin-4",
+      "govuk-!-margin-5",
+      "govuk-!-margin-6",
+      "govuk-!-margin-7",
+      "govuk-!-margin-8",
+      "govuk-!-margin-9",
+      "govuk-!-margin-top-0",
+      "govuk-!-margin-top-1",
+      "govuk-!-margin-top-2",
+      "govuk-!-margin-top-3",
+      "govuk-!-margin-top-4",
+      "govuk-!-margin-top-5",
+      "govuk-!-margin-top-6",
+      "govuk-!-margin-top-7",
+      "govuk-!-margin-top-8",
+      "govuk-!-margin-top-9",
+      "govuk-!-margin-bottom-0",
+      "govuk-!-margin-bottom-1",
+      "govuk-!-margin-bottom-2",
+      "govuk-!-margin-bottom-3",
+      "govuk-!-margin-bottom-4",
+      "govuk-!-margin-bottom-5",
+      "govuk-!-margin-bottom-6",
+      "govuk-!-margin-bottom-7",
+      "govuk-!-margin-bottom-8",
+      "govuk-!-margin-bottom-9"
+    ],
+    "padding": [
+      "govuk-!-padding-0",
+      "govuk-!-padding-1",
+      "govuk-!-padding-2",
+      "govuk-!-padding-3",
+      "govuk-!-padding-4",
+      "govuk-!-padding-5",
+      "govuk-!-padding-6",
+      "govuk-!-padding-7",
+      "govuk-!-padding-8",
+      "govuk-!-padding-9",
+      "govuk-!-padding-top-0",
+      "govuk-!-padding-top-1",
+      "govuk-!-padding-top-2",
+      "govuk-!-padding-top-3",
+      "govuk-!-padding-top-4",
+      "govuk-!-padding-top-5",
+      "govuk-!-padding-top-6",
+      "govuk-!-padding-top-7",
+      "govuk-!-padding-top-8",
+      "govuk-!-padding-top-9",
+      "govuk-!-padding-bottom-0",
+      "govuk-!-padding-bottom-1",
+      "govuk-!-padding-bottom-2",
+      "govuk-!-padding-bottom-3",
+      "govuk-!-padding-bottom-4",
+      "govuk-!-padding-bottom-5",
+      "govuk-!-padding-bottom-6",
+      "govuk-!-padding-bottom-7",
+      "govuk-!-padding-bottom-8",
+      "govuk-!-padding-bottom-9"
+    ]
+  },
+  "utility": {
+    "visibility": [
+      "govuk-visually-hidden",
+      "govuk-visually-hidden-focusable"
+    ],
+    "display": [
+      "govuk-!-display-inline",
+      "govuk-!-display-inline-block",
+      "govuk-!-display-block",
+      "govuk-!-display-none"
+    ],
+    "text": [
+      "govuk-!-font-weight-regular",
+      "govuk-!-font-weight-bold",
+      "govuk-!-font-size-14",
+      "govuk-!-font-size-16",
+      "govuk-!-font-size-19",
+      "govuk-!-font-size-24",
+      "govuk-!-font-size-27",
+      "govuk-!-font-size-36",
+      "govuk-!-font-size-48",
+      "govuk-!-font-size-80"
+    ]
+  },
+  "forms": {
+    "groups": [
+      "govuk-form-group",
+      "govuk-form-group--error"
+    ],
+    "labels": [
+      "govuk-label",
+      "govuk-label--l",
+      "govuk-label--m",
+      "govuk-label--s",
+      "govuk-label--xl",
+      "govuk-label-wrapper"
+    ],
+    "hints": [
+      "govuk-hint"
+    ]
+  }
+}

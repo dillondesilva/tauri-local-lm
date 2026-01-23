@@ -1,0 +1,588 @@
+{
+  "version": "5.4.0",
+  "description": "GOV.UK Design System CSS class lookup table for validation",
+  "categories": {
+    "buttons": {
+      "base": ["govuk-button"],
+      "modifiers": [
+        "govuk-button--secondary",
+        "govuk-button--warning",
+        "govuk-button--start",
+        "govuk-button--disabled"
+      ],
+      "groups": ["govuk-button-group"]
+    },
+    "forms": {
+      "base": [
+        "govuk-form-group",
+        "govuk-label",
+        "govuk-hint",
+        "govuk-input",
+        "govuk-textarea",
+        "govuk-select",
+        "govuk-radios",
+        "govuk-checkboxes",
+        "govuk-file-upload"
+      ],
+      "modifiers": [
+        "govuk-form-group--error",
+        "govuk-input--error",
+        "govuk-input--width-2",
+        "govuk-input--width-3",
+        "govuk-input--width-4",
+        "govuk-input--width-5",
+        "govuk-input--width-10",
+        "govuk-input--width-20",
+        "govuk-textarea--error",
+        "govuk-select--error",
+        "govuk-label--s",
+        "govuk-label--m",
+        "govuk-label--l",
+        "govuk-label--xl"
+      ],
+      "wrappers": [
+        "govuk-radios__item",
+        "govuk-radios__input",
+        "govuk-radios__label",
+        "govuk-radios__hint",
+        "govuk-radios__divider",
+        "govuk-radios__conditional",
+        "govuk-radios__conditional--hidden",
+        "govuk-radios--small",
+        "govuk-radios--inline",
+        "govuk-checkboxes__item",
+        "govuk-checkboxes__input",
+        "govuk-checkboxes__label",
+        "govuk-checkboxes__hint",
+        "govuk-checkboxes__conditional",
+        "govuk-checkboxes__conditional--hidden",
+        "govuk-checkboxes--small"
+      ]
+    },
+    "date_input": {
+      "base": ["govuk-date-input"],
+      "wrappers": [
+        "govuk-date-input__item",
+        "govuk-date-input__label",
+        "govuk-date-input__input"
+      ]
+    },
+    "errors": {
+      "base": [
+        "govuk-error-message",
+        "govuk-error-summary"
+      ],
+      "wrappers": [
+        "govuk-error-summary__title",
+        "govuk-error-summary__body",
+        "govuk-error-summary__list"
+      ],
+      "helpers": ["govuk-visually-hidden"]
+    },
+    "fieldset": {
+      "base": ["govuk-fieldset"],
+      "wrappers": [
+        "govuk-fieldset__legend",
+        "govuk-fieldset__legend--s",
+        "govuk-fieldset__legend--m",
+        "govuk-fieldset__legend--l",
+        "govuk-fieldset__legend--xl",
+        "govuk-fieldset__heading"
+      ]
+    },
+    "typography": {
+      "headings": [
+        "govuk-heading-xl",
+        "govuk-heading-l",
+        "govuk-heading-m",
+        "govuk-heading-s"
+      ],
+      "body": [
+        "govuk-body",
+        "govuk-body-l",
+        "govuk-body-s"
+      ],
+      "captions": [
+        "govuk-caption-xl",
+        "govuk-caption-l",
+        "govuk-caption-m"
+      ],
+      "links": [
+        "govuk-link",
+        "govuk-link--no-underline",
+        "govuk-link--no-visited-state",
+        "govuk-link--muted"
+      ],
+      "lists": [
+        "govuk-list",
+        "govuk-list--bullet",
+        "govuk-list--number",
+        "govuk-list--spaced"
+      ],
+      "sections": [
+        "govuk-section-break",
+        "govuk-section-break--xl",
+        "govuk-section-break--l",
+        "govuk-section-break--m",
+        "govuk-section-break--visible"
+      ]
+    },
+    "layout": {
+      "width_containers": [
+        "govuk-width-container"
+      ],
+      "main_wrapper": [
+        "govuk-main-wrapper",
+        "govuk-main-wrapper--auto-spacing",
+        "govuk-main-wrapper--l"
+      ],
+      "grid": [
+        "govuk-grid-row",
+        "govuk-grid-column-one-quarter",
+        "govuk-grid-column-one-third",
+        "govuk-grid-column-one-half",
+        "govuk-grid-column-two-thirds",
+        "govuk-grid-column-three-quarters",
+        "govuk-grid-column-full",
+        "govuk-grid-column-one-quarter-from-desktop",
+        "govuk-grid-column-one-third-from-desktop",
+        "govuk-grid-column-one-half-from-desktop",
+        "govuk-grid-column-two-thirds-from-desktop",
+        "govuk-grid-column-three-quarters-from-desktop"
+      ]
+    },
+    "spacing": {
+      "margin_top": [
+        "govuk-!-margin-top-0",
+        "govuk-!-margin-top-1",
+        "govuk-!-margin-top-2",
+        "govuk-!-margin-top-3",
+        "govuk-!-margin-top-4",
+        "govuk-!-margin-top-5",
+        "govuk-!-margin-top-6",
+        "govuk-!-margin-top-7",
+        "govuk-!-margin-top-8",
+        "govuk-!-margin-top-9"
+      ],
+      "margin_bottom": [
+        "govuk-!-margin-bottom-0",
+        "govuk-!-margin-bottom-1",
+        "govuk-!-margin-bottom-2",
+        "govuk-!-margin-bottom-3",
+        "govuk-!-margin-bottom-4",
+        "govuk-!-margin-bottom-5",
+        "govuk-!-margin-bottom-6",
+        "govuk-!-margin-bottom-7",
+        "govuk-!-margin-bottom-8",
+        "govuk-!-margin-bottom-9"
+      ],
+      "margin_left": [
+        "govuk-!-margin-left-0",
+        "govuk-!-margin-left-1",
+        "govuk-!-margin-left-2",
+        "govuk-!-margin-left-3",
+        "govuk-!-margin-left-4",
+        "govuk-!-margin-left-5",
+        "govuk-!-margin-left-6",
+        "govuk-!-margin-left-7",
+        "govuk-!-margin-left-8",
+        "govuk-!-margin-left-9"
+      ],
+      "margin_right": [
+        "govuk-!-margin-right-0",
+        "govuk-!-margin-right-1",
+        "govuk-!-margin-right-2",
+        "govuk-!-margin-right-3",
+        "govuk-!-margin-right-4",
+        "govuk-!-margin-right-5",
+        "govuk-!-margin-right-6",
+        "govuk-!-margin-right-7",
+        "govuk-!-margin-right-8",
+        "govuk-!-margin-right-9"
+      ],
+      "margin": [
+        "govuk-!-margin-0",
+        "govuk-!-margin-1",
+        "govuk-!-margin-2",
+        "govuk-!-margin-3",
+        "govuk-!-margin-4",
+        "govuk-!-margin-5",
+        "govuk-!-margin-6",
+        "govuk-!-margin-7",
+        "govuk-!-margin-8",
+        "govuk-!-margin-9"
+      ],
+      "padding_top": [
+        "govuk-!-padding-top-0",
+        "govuk-!-padding-top-1",
+        "govuk-!-padding-top-2",
+        "govuk-!-padding-top-3",
+        "govuk-!-padding-top-4",
+        "govuk-!-padding-top-5",
+        "govuk-!-padding-top-6",
+        "govuk-!-padding-top-7",
+        "govuk-!-padding-top-8",
+        "govuk-!-padding-top-9"
+      ],
+      "padding_bottom": [
+        "govuk-!-padding-bottom-0",
+        "govuk-!-padding-bottom-1",
+        "govuk-!-padding-bottom-2",
+        "govuk-!-padding-bottom-3",
+        "govuk-!-padding-bottom-4",
+        "govuk-!-padding-bottom-5",
+        "govuk-!-padding-bottom-6",
+        "govuk-!-padding-bottom-7",
+        "govuk-!-padding-bottom-8",
+        "govuk-!-padding-bottom-9"
+      ],
+      "padding_left": [
+        "govuk-!-padding-left-0",
+        "govuk-!-padding-left-1",
+        "govuk-!-padding-left-2",
+        "govuk-!-padding-left-3",
+        "govuk-!-padding-left-4",
+        "govuk-!-padding-left-5",
+        "govuk-!-padding-left-6",
+        "govuk-!-padding-left-7",
+        "govuk-!-padding-left-8",
+        "govuk-!-padding-left-9"
+      ],
+      "padding_right": [
+        "govuk-!-padding-right-0",
+        "govuk-!-padding-right-1",
+        "govuk-!-padding-right-2",
+        "govuk-!-padding-right-3",
+        "govuk-!-padding-right-4",
+        "govuk-!-padding-right-5",
+        "govuk-!-padding-right-6",
+        "govuk-!-padding-right-7",
+        "govuk-!-padding-right-8",
+        "govuk-!-padding-right-9"
+      ],
+      "padding": [
+        "govuk-!-padding-0",
+        "govuk-!-padding-1",
+        "govuk-!-padding-2",
+        "govuk-!-padding-3",
+        "govuk-!-padding-4",
+        "govuk-!-padding-5",
+        "govuk-!-padding-6",
+        "govuk-!-padding-7",
+        "govuk-!-padding-8",
+        "govuk-!-padding-9"
+      ],
+      "static_margin": [
+        "govuk-!-static-margin-0",
+        "govuk-!-static-margin-1",
+        "govuk-!-static-margin-2",
+        "govuk-!-static-margin-3",
+        "govuk-!-static-margin-4",
+        "govuk-!-static-margin-5",
+        "govuk-!-static-margin-6",
+        "govuk-!-static-margin-7",
+        "govuk-!-static-margin-8",
+        "govuk-!-static-margin-9"
+      ],
+      "static_padding": [
+        "govuk-!-static-padding-0",
+        "govuk-!-static-padding-1",
+        "govuk-!-static-padding-2",
+        "govuk-!-static-padding-3",
+        "govuk-!-static-padding-4",
+        "govuk-!-static-padding-5",
+        "govuk-!-static-padding-6",
+        "govuk-!-static-padding-7",
+        "govuk-!-static-padding-8",
+        "govuk-!-static-padding-9"
+      ]
+    },
+    "display": {
+      "visibility": [
+        "govuk-!-display-block",
+        "govuk-!-display-inline",
+        "govuk-!-display-inline-block",
+        "govuk-!-display-none",
+        "govuk-!-display-none-print"
+      ],
+      "text_align": [
+        "govuk-!-text-align-left",
+        "govuk-!-text-align-centre",
+        "govuk-!-text-align-right"
+      ]
+    },
+    "font": {
+      "weight": [
+        "govuk-!-font-weight-regular",
+        "govuk-!-font-weight-bold"
+      ],
+      "size": [
+        "govuk-!-font-size-14",
+        "govuk-!-font-size-16",
+        "govuk-!-font-size-19",
+        "govuk-!-font-size-24",
+        "govuk-!-font-size-27",
+        "govuk-!-font-size-36",
+        "govuk-!-font-size-48",
+        "govuk-!-font-size-80"
+      ],
+      "tabular": ["govuk-!-font-tabular-numbers"]
+    },
+    "width": {
+      "overrides": [
+        "govuk-!-width-one-quarter",
+        "govuk-!-width-one-third",
+        "govuk-!-width-one-half",
+        "govuk-!-width-two-thirds",
+        "govuk-!-width-three-quarters",
+        "govuk-!-width-full"
+      ]
+    },
+    "panels": {
+      "base": ["govuk-panel", "govuk-inset-text", "govuk-warning-text"],
+      "modifiers": ["govuk-panel--confirmation"],
+      "wrappers": [
+        "govuk-panel__title",
+        "govuk-panel__body",
+        "govuk-warning-text__icon",
+        "govuk-warning-text__text",
+        "govuk-warning-text__assistive"
+      ]
+    },
+    "summary_list": {
+      "base": ["govuk-summary-list"],
+      "modifiers": [
+        "govuk-summary-list--no-border"
+      ],
+      "wrappers": [
+        "govuk-summary-list__row",
+        "govuk-summary-list__key",
+        "govuk-summary-list__value",
+        "govuk-summary-list__actions",
+        "govuk-summary-list__actions-list",
+        "govuk-summary-list__actions-list-item"
+      ],
+      "card": [
+        "govuk-summary-card",
+        "govuk-summary-card__title-wrapper",
+        "govuk-summary-card__title",
+        "govuk-summary-card__actions",
+        "govuk-summary-card__content"
+      ]
+    },
+    "tables": {
+      "base": ["govuk-table"],
+      "modifiers": ["govuk-table--small-text-until-tablet"],
+      "wrappers": [
+        "govuk-table__head",
+        "govuk-table__body",
+        "govuk-table__row",
+        "govuk-table__header",
+        "govuk-table__cell",
+        "govuk-table__caption"
+      ],
+      "cell_modifiers": [
+        "govuk-table__header--numeric",
+        "govuk-table__cell--numeric"
+      ],
+      "caption_modifiers": [
+        "govuk-table__caption--s",
+        "govuk-table__caption--m",
+        "govuk-table__caption--l",
+        "govuk-table__caption--xl"
+      ]
+    },
+    "tags": {
+      "base": ["govuk-tag"],
+      "colors": [
+        "govuk-tag--grey",
+        "govuk-tag--green",
+        "govuk-tag--turquoise",
+        "govuk-tag--blue",
+        "govuk-tag--light-blue",
+        "govuk-tag--purple",
+        "govuk-tag--pink",
+        "govuk-tag--red",
+        "govuk-tag--orange",
+        "govuk-tag--yellow"
+      ]
+    },
+    "task_list": {
+      "base": ["govuk-task-list"],
+      "wrappers": [
+        "govuk-task-list__item",
+        "govuk-task-list__item--with-link",
+        "govuk-task-list__name-and-hint",
+        "govuk-task-list__link",
+        "govuk-task-list__hint",
+        "govuk-task-list__status"
+      ]
+    },
+    "tabs": {
+      "base": ["govuk-tabs"],
+      "wrappers": [
+        "govuk-tabs__title",
+        "govuk-tabs__list",
+        "govuk-tabs__list-item",
+        "govuk-tabs__list-item--selected",
+        "govuk-tabs__tab",
+        "govuk-tabs__panel",
+        "govuk-tabs__panel--hidden"
+      ]
+    },
+    "accordion": {
+      "base": ["govuk-accordion"],
+      "wrappers": [
+        "govuk-accordion__section",
+        "govuk-accordion__section--expanded",
+        "govuk-accordion__section-header",
+        "govuk-accordion__section-heading",
+        "govuk-accordion__section-button",
+        "govuk-accordion__section-summary",
+        "govuk-accordion__section-content",
+        "govuk-accordion__show-all",
+        "govuk-accordion__show-all-text",
+        "govuk-accordion__section-heading-text",
+        "govuk-accordion__section-heading-text-focus"
+      ]
+    },
+    "details": {
+      "base": ["govuk-details"],
+      "wrappers": [
+        "govuk-details__summary",
+        "govuk-details__summary-text",
+        "govuk-details__text"
+      ]
+    },
+    "breadcrumbs": {
+      "base": ["govuk-breadcrumbs"],
+      "modifiers": ["govuk-breadcrumbs--collapse-on-mobile"],
+      "wrappers": [
+        "govuk-breadcrumbs__list",
+        "govuk-breadcrumbs__list-item",
+        "govuk-breadcrumbs__link"
+      ]
+    },
+    "back_link": {
+      "base": ["govuk-back-link"],
+      "modifiers": ["govuk-back-link--inverse"]
+    },
+    "pagination": {
+      "base": ["govuk-pagination"],
+      "modifiers": ["govuk-pagination--block"],
+      "wrappers": [
+        "govuk-pagination__list",
+        "govuk-pagination__item",
+        "govuk-pagination__item--current",
+        "govuk-pagination__item--ellipsis",
+        "govuk-pagination__link",
+        "govuk-pagination__link-title",
+        "govuk-pagination__link-label",
+        "govuk-pagination__prev",
+        "govuk-pagination__next"
+      ]
+    },
+    "phase_banner": {
+      "base": ["govuk-phase-banner"],
+      "wrappers": [
+        "govuk-phase-banner__content",
+        "govuk-phase-banner__text"
+      ]
+    },
+    "notification_banner": {
+      "base": ["govuk-notification-banner"],
+      "modifiers": ["govuk-notification-banner--success"],
+      "wrappers": [
+        "govuk-notification-banner__header",
+        "govuk-notification-banner__title",
+        "govuk-notification-banner__content",
+        "govuk-notification-banner__heading",
+        "govuk-notification-banner__link"
+      ]
+    },
+    "cookie_banner": {
+      "base": ["govuk-cookie-banner"],
+      "wrappers": [
+        "govuk-cookie-banner__message",
+        "govuk-cookie-banner__heading",
+        "govuk-cookie-banner__content",
+        "govuk-cookie-banner__actions"
+      ],
+      "hidden": ["govuk-cookie-banner__message--hidden"]
+    },
+    "skip_link": {
+      "base": ["govuk-skip-link"]
+    },
+    "header": {
+      "base": ["govuk-header"],
+      "wrappers": [
+        "govuk-header__container",
+        "govuk-header__logo",
+        "govuk-header__content",
+        "govuk-header__link",
+        "govuk-header__link--homepage",
+        "govuk-header__logotype",
+        "govuk-header__product-name",
+        "govuk-header__service-name",
+        "govuk-header__navigation",
+        "govuk-header__navigation-list",
+        "govuk-header__navigation-item",
+        "govuk-header__navigation-item--active",
+        "govuk-header__menu-button"
+      ]
+    },
+    "footer": {
+      "base": ["govuk-footer"],
+      "wrappers": [
+        "govuk-footer__meta",
+        "govuk-footer__meta-item",
+        "govuk-footer__meta-item--grow",
+        "govuk-footer__link",
+        "govuk-footer__inline-list",
+        "govuk-footer__inline-list-item",
+        "govuk-footer__licence-description",
+        "govuk-footer__licence-logo",
+        "govuk-footer__copyright-logo",
+        "govuk-footer__navigation",
+        "govuk-footer__section",
+        "govuk-footer__section-break",
+        "govuk-footer__heading",
+        "govuk-footer__list"
+      ]
+    },
+    "character_count": {
+      "base": ["govuk-character-count"],
+      "wrappers": [
+        "govuk-character-count__message",
+        "govuk-character-count__status"
+      ]
+    },
+    "exit_this_page": {
+      "base": ["govuk-exit-this-page"],
+      "wrappers": [
+        "govuk-exit-this-page__button",
+        "govuk-exit-this-page__indicator"
+      ]
+    },
+    "password_input": {
+      "base": ["govuk-password-input"],
+      "wrappers": [
+        "govuk-password-input__wrapper",
+        "govuk-password-input__toggle"
+      ]
+    },
+    "visually_hidden": {
+      "base": [
+        "govuk-visually-hidden",
+        "govuk-visually-hidden-focusable"
+      ]
+    }
+  },
+  "all_classes": [],
+  "patterns": {
+    "base_component": "^govuk-[a-z-]+$",
+    "modifier": "^govuk-[a-z-]+--[a-z-]+$",
+    "wrapper": "^govuk-[a-z-]+__[a-z-]+$",
+    "override": "^govuk-!-[a-z-]+-[a-z0-9-]+$"
+  }
+}
